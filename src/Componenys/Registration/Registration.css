@@ -1,0 +1,30 @@
+#registrationbox{
+    background: linear-gradient(rgb(239, 235, 235),rgb(247, 242, 246));
+    height: 400px;
+    align-content: center;
+    text-align: center;
+}
+.input{
+    height: 30px;
+    width: 40%;
+    text-align: center;
+    border: bottom 2px;
+    white-space: 2px;
+    display: grid;
+    margin:2px auto;
+    align-content: center;
+    background: linear-gradient(rgb(215, 220, 221),rgb(189, 224, 239));
+    border-radius: 30px;
+}
+#registerbtn{
+    height: 30px;
+    width: 20%;
+    background-color:rgba(71, 85, 247,0.7);
+    border-radius: 30px;
+}
+#registerbtn:hover{
+    height: 35px;
+    width: 22%;
+    background-color: blue;
+
+}

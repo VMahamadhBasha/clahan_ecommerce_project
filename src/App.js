@@ -1,0 +1,18 @@
+import { BrowserRouter } from "react-router-dom";
+import Landing from "./Componenys/Landing/Landing";
+import Link from "./Componenys/Link/Link";
+
+
+export default  function App() {
+  return (
+    <>
+    <BrowserRouter>
+    <Landing/>
+    <Link/>
+    </BrowserRouter>
+    </>
+  );
+}
+
+
+  
