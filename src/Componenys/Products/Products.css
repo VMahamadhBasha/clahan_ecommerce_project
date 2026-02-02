@@ -1,0 +1,86 @@
+section{
+    background: linear-gradient(rgb(210, 234, 243),rgb(235, 223, 213));
+    flex-direction: column;
+}
+.fashionsection,.mobilesection,.electronicsection,.sportsection{
+    background:linear-gradient(rgb(248, 223, 175),rgb(154, 199, 239));
+    padding:10px;
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 10px;
+
+}
+.productcontainer{
+    border: 4px solid grey ;
+    border-radius: 10px;
+    align-content: center;
+    
+}
+
+.price{
+    margin-left: 10px;
+}
+.addtocart button{
+    margin-left: 40px;
+    width: 60px;
+    background-color:aliceblue;
+    margin-bottom: 10px;
+    border-radius: 5px;
+}
+.addtocart button:hover{
+    background-color: rgb(238, 202, 135);
+    
+}
+
+
+section {
+    transition: 0.3s ease;
+}
+
+section:hover {
+    opacity: 0.95;
+}
+
+.fashionsection:hover,
+.mobilesection:hover,
+.electronicsection:hover,
+.sportsection:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.productcontainer {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.productcontainer:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-color: rgb(100, 150, 200);
+}
+
+
+.price {
+    transition: color 0.2s ease;
+}
+
+.price:hover {
+    color: rgb(220, 20, 60);
+}
+
+
+.addtocart button {
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.addtocart button:hover {
+    background-color: rgb(238, 202, 135);
+    transform: scale(1.05);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.addtocart button:active {
+    transform: scale(0.98);
+}

@@ -5,7 +5,6 @@ export default function Landing(){
     return (
         <>
         <Navbar/>
-        <Footer/>
         </>
     );
 };

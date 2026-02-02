@@ -14,7 +14,7 @@ export default function Login() {
         }
 
         if (email === 'basha@gmail.com' && password === '123456') {
-            navigate("/home"); 
+            navigate("/"); 
         } else {
             alert("Invalid Email / Password");
         }
